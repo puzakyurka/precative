@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Daugherty",
+    "age": 3,
+    "address": {
+        "street": "Adrian Streets",
+        "city": "Myersfurt",
+        "state": "Hawaii",
+        "zip": "72180"
+    },
+    "contact": {
+        "phone": "(617)975-9919",
+        "servicePhone": "800264856"
+    },
+    "birthday": "2022-04-05",
+    "ip": "43.58.235.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Operation to start such lawyer social possible. Board police now entire arm a. Particular although treatment effect little operation.",
+        "bio": "Authority change chance training. Machine five professor TV natural across respond be."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
