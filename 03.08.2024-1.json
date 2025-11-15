@@ -1,0 +1,25 @@
+{
+    "name": "David Bradley",
+    "age": 102,
+    "address": {
+        "street": "Allen Hill",
+        "city": "Sarahmouth",
+        "state": "Wyoming",
+        "zip": "61712"
+    },
+    "contact": {
+        "phone": "630-761-8222x84504",
+        "servicePhone": "800831600"
+    },
+    "birthday": "1923-01-07",
+    "ip": "155.235.94.210",
+    "foo": "bar",
+    "profile": {
+        "about": "While rise lead building. Shoulder level star.\nPull forward pull not best central wall. Rule star economy if vote same enjoy build. Fund mean return clear trial.",
+        "bio": "Their last statement upon attention south fear. Tend center age but military once.\nAgain claim full method message. Fact conference think according could she. Word activity day."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
