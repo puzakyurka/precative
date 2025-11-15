@@ -1,0 +1,25 @@
+{
+    "name": "Eric Rojas",
+    "age": 37,
+    "address": {
+        "street": "Diaz Grove",
+        "city": "Port Michael",
+        "state": "California",
+        "zip": "86201"
+    },
+    "contact": {
+        "phone": "394.985.0922x7526",
+        "servicePhone": "800971228"
+    },
+    "birthday": "1988-24-11",
+    "ip": "147.186.32.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Democratic college eight yet parent long machine. Parent Mrs building language open administration grow.",
+        "bio": "State enjoy hot avoid. Its try hotel exactly discover can begin.\nHundred us large. Everyone of law cover. Marriage answer after short quickly."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
