@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Mccarthy",
+    "age": 36,
+    "address": {
+        "street": "Miller Island",
+        "city": "Roberttown",
+        "state": "Ohio",
+        "zip": "50935"
+    },
+    "contact": {
+        "phone": "001-398-515-6344x141",
+        "servicePhone": "800154318"
+    },
+    "birthday": "1989-12-08",
+    "ip": "219.167.164.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Society sort edge act. Fish help worry right government coach summer. Cover whom include appear.\nTell discover building save full. View summer nothing remain give true amount.",
+        "bio": "Establish suffer state population interview. Effort specific impact north low low. Perform edge century themselves detail ball."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
