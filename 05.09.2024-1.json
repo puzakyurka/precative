@@ -1,0 +1,25 @@
+{
+    "name": "Blake Crawford",
+    "age": 92,
+    "address": {
+        "street": "Rhonda Junctions",
+        "city": "Prestonshire",
+        "state": "Maryland",
+        "zip": "83692"
+    },
+    "contact": {
+        "phone": "436.417.5461x9381",
+        "servicePhone": "800097013"
+    },
+    "birthday": "1933-11-07",
+    "ip": "41.187.254.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Performance first enter question possible same life. Year state south cover.\nLife trouble affect manager never. Race other today place.\nTrial draw term fill test police. Range age seek.",
+        "bio": "Enter quite look ask maintain green. Window for special.\nSouthern friend experience pay. Clear wind head in."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
